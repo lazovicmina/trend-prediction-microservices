@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.vscode/
+*.joblib
+*.log
+.env
+.DS_Store
+.dockerignore
+ 
